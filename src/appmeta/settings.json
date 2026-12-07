@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "beats_per_chord": {
+      "type": "enum",
+      "label": "Beats per chord",
+      "default": "4",
+      "options": [
+        { "value": "2", "label": "2 beats" },
+        { "value": "4", "label": "4 beats (one bar)" },
+        { "value": "8", "label": "8 beats (two bars)" }
+      ]
+    },
+    "click": {
+      "type": "boolean",
+      "label": "Metronome click",
+      "default": true
+    }
+  }
+}
